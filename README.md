@@ -1,4 +1,12 @@
-## Hi there 👋
+![banner](./banner.jpeg)
+
+learning to code. practicing c++ and web fundamentals. 
+
+### current stack
+- c++
+- javascript
+- html / css
+
 
 <!--
 **solitudeep/solitudeep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
